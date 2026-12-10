@@ -31,7 +31,7 @@ jobs:
           VITE_LEADS_ENDPOINT: https://luukse-api.onrender.com/api/v1/leads
       - run: |
           cp dist/index.html dist/404.html
-          for r in sobre termos privacidade cookies contato seja-motorista seja-parceiro excelencia frotas; do mkdir -p dist/$r && cp dist/index.html dist/$r/index.html; done
+          for r in sobre termos privacidade cookies contato seja-motorista seja-parceiro excelencia frotas excluir-conta; do mkdir -p dist/$r && cp dist/index.html dist/$r/index.html; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

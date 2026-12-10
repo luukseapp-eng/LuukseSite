@@ -95,6 +95,7 @@ export default function Footer() {
           <Link to="/termos">Termos</Link>
           <Link to="/privacidade">Privacidade</Link>
           <Link to="/cookies">Cookies</Link>
+          <Link to="/excluir-conta">Excluir conta</Link>
         </div>
       </div>
 
