@@ -12,6 +12,7 @@ import SejaMotorista from './pages/SejaMotorista'
 import SejaParceiro from './pages/SejaParceiro'
 import Excelencia from './pages/Excelencia'
 import Frotas from './pages/Frotas'
+import ExcluirConta from './pages/ExcluirConta'
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation()
@@ -43,6 +44,7 @@ function AppRoutes() {
         <Route path="/seja-parceiro" element={<SejaParceiro />} />
         <Route path="/excelencia" element={<Excelencia />} />
         <Route path="/frotas" element={<Frotas />} />
+        <Route path="/excluir-conta" element={<ExcluirConta />} />
       </Routes>
       <Footer />
     </>

@@ -48,6 +48,7 @@ Artefatos em `dist/`.
 | `/termos` | Termos de uso |
 | `/privacidade` | Política de privacidade |
 | `/cookies` | Cookies |
+| `/excluir-conta` | Excluir conta (LGPD) |
 | `/contato` | Contato / solicitar |
 | `/seja-motorista` | Cadastro de interesse — motoristas |
 | `/seja-parceiro` | Parcerias |
