@@ -1,4 +1,4 @@
-{/* RASCUNHO — texto para revisão da Angel antes do merge (tarefa do Pedro, 2026-12-10).
+{/* Texto APROVADO pela Angel em 10/12/2026.
     Fontes verificadas: Política de Privacidade, Seções 9.3 e 10.2; LuukseAPI
     src/identity/accountDeletion.js; LuukseApp DeleteAccountScreen. */}
 import PageShell from './PageShell'
