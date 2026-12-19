@@ -1,6 +1,6 @@
-# Termos de Uso — LUUKSE
+# Termos de Uso: LUUKSE
 
-**Versão 8.1 — Data: 05/12/2026 — Vigência: a partir da publicação na Plataforma**
+**Versão 8.1 · Data: 05/12/2026 · Vigência: a partir da publicação na Plataforma**
 
 **Histórico de versões dos Termos de Uso**
 
@@ -28,7 +28,7 @@
 | 7.5 | 30/10/2026 | Nova cláusula 7A.12 (Confidencialidade e privacidade do cliente), com aceite separado do motorista, responsabilidade da frota, penalidades e multa contratual (valor a definir); cláusula 5.3, item (g). |
 | 7.6 | 30/10/2026 | Revisão jurídica: tarifa do Asaas na cobrança suportada pela LUUKSE perante o motorista e aviso das alterações da política de repasse (cláusulas 6.4 e 6.6); redação fiscal menos categórica, sujeita à revisão da contabilidade (cláusulas 6.7 e 6.8); Confidencialidade (7A.12): multa de R$ 20.000,00 ou R$ 50.000,00 conforme a gravidade e a extensão da divulgação, devida à LUUKSE, sem prejuízo dos danos do cliente, sem subordinação e exceção ampliada para gravação de segurança; Programa Excelência (Seção 7B) passa a começar na data de início das operações reais da LUUKSE, com ciclos trimestrais e anual contados dessa data e sem calendário fixo; prazo de 10 dias corridos para manifestação antes do cancelamento de premiação; notificação válida do motorista (7C.4), direito de regresso (7C.5.2) e informações à frota (7C.7) com redação mais detalhada. |
 | 7.8 | 25/11/2026 | Taxa de cancelamento e de cliente ausente da viagem imediata: **R\$ 15,00** mais a tarifa do Asaas, que **não é devolvida no estorno**; definida a destinação das taxas de cancelamento ao motorista. Reembolso integral até 2 minutos após o aceite e quando o motorista cancela (inalterado). Cláusulas 6.2.1, 6.4, 7.1, 7.2, 7.5 e Anexos A.1, A.4, A.5 e A.7. |
-| 7.9 | 28/11/2026 | Nova Seção 6B (Prestação de Serviços Financeiros — Asaas), com a cláusula da instituição de pagamento, os canais de suporte financeiro (0800 009 0037 e contato@asaas.com.br) e a subconta operacional: o valor da viagem não ingressa na conta principal da LUUKSE. Nova cláusula 6A.9 (Cartão do plano): o titular, e no plano Enterprise (Corporativo) também o gestor, pode ativar um cartão próprio para as viagens dos membros; o cartão do gestor deixa de pagar imediatamente se ele deixar o cargo ou o plano; se não houver cartão ativo, a cobrança não é feita. Ajustes de redação nas cláusulas 6.2.1, 6.7, 6.8, 6.9, 7A.11 e 7A.11.3 para alinhar o fluxo dos valores ao Asaas. |
+| 7.9 | 28/11/2026 | Nova Seção 6B (Prestação de Serviços Financeiros: Asaas), com a cláusula da instituição de pagamento, os canais de suporte financeiro (0800 009 0037 e contato@asaas.com.br) e a subconta operacional: o valor da viagem não ingressa na conta principal da LUUKSE. Nova cláusula 6A.9 (Cartão do plano): o titular, e no plano Enterprise (Corporativo) também o gestor, pode ativar um cartão próprio para as viagens dos membros; o cartão do gestor deixa de pagar imediatamente se ele deixar o cargo ou o plano; se não houver cartão ativo, a cobrança não é feita. Ajustes de redação nas cláusulas 6.2.1, 6.7, 6.8, 6.9, 7A.11 e 7A.11.3 para alinhar o fluxo dos valores ao Asaas. |
 | 8.0 | 02/12/2026 | Retirados os percentuais e valores de repasse ao motorista nas taxas de cancelamento, de cliente ausente e na cobertura de boleto corporativo não pago; a destinação passa a remeter à política de repasse vigente, informada no aplicativo do motorista. |
 | 8.1 | 05/12/2026 | Anexo A.7 passa a abranger toda viagem que não seja imediata (agendada, motorista dedicado ou diária, evento e traslado de aeroporto). Cancelamento: mais de 2 horas antes do horário marcado, gratuito; 2 horas ou menos, inclusive com o motorista a caminho, 25% do valor pago pelo cliente, excluída a gorjeta; motorista no local de embarque (“cheguei”), a partir do horário marcado, 50%. Gratuito se nenhum motorista tiver confirmado ou se a reserva ainda não estiver paga, mesmo dentro de 2 horas. A chegada antes do horário marcado não aumenta a taxa. Sem acumulação: vale o estágio mais avançado. Cliente ausente dessas viagens permanece em 50% depois da espera gratuita e da tentativa de contato (20 minutos no aeroporto, 5 minutos nos demais casos e 10 minutos com acessibilidade). Inalterados: viagem imediata (grátis até 2 minutos após o aceite; depois, R\$ 15,00 mais a tarifa do Asaas, que não é devolvida no estorno), reembolso integral quando o motorista cancela, contestação e dispensa por acessibilidade, força maior e vigência apenas para viagens confirmadas depois da publicação (cláusulas 7.1, 7.3, 7.4, 12.1 e Anexo A.7). |
 | 7.7 | 30/10/2026 | Revisão jurídica complementar: contestação da premiação do Programa Excelência com prazo de 30 dias para contestar e de 15 dias para resposta, com possibilidade de prorrogação justificada (cláusula 7B.8.1, item (e)); premiação paga em lançamento próprio, separado do repasse à frota (cláusula 7B.12, item (d)); base de cálculo da taxa de cancelamento de viagens agendadas definida (Anexo A.7); critério objetivo para a multa de R\$ 50.000,00 por divulgação de especial gravidade (cláusula 7A.12.6); modelo fiscal de intermediação definido nas cláusulas 6.7 e 6.8 (sem retenção de IRRF/INSS dos motoristas, resumo anual de ganhos e, no plano Empresa, boleto único com nota de débito das viagens e NFS-e só dos serviços da LUUKSE); aprovação automatizada do cadastro do motorista quando todas as verificações forem favoráveis, sempre com análise humana de qualquer pendência e com pedido de revisão para o motorista reprovado (cláusula 7A.4.6).; viagens do plano Empresa pagas ao motorista e à frota somente após o cliente corporativo pagar o boleto mensal, exibidas no aplicativo como “a receber – aguardando pagamento da empresa” (cláusulas 6.8 e 7A.11.3), com **prazo máximo de 2 meses**: se a empresa não pagar, definida a cobertura da LUUKSE ao motorista, sem juros nem indenização adicional (cláusula 7A.11.3). Ajustes de redação da revisão jurídica nas cláusulas 7B.8.1(e), 7B.12(d), 7A.12.6, 7A.4.6, 6.7, 6.8 e Anexo A.7. |
@@ -39,7 +39,7 @@
 
 1.2. **Aceite destacado.** No cadastro, você aceita estes Termos marcando uma caixa própria, que não vem pré-marcada. A Política de Privacidade é um documento separado, apresentado no mesmo momento para leitura. Consentimentos opcionais (comunicações de marketing, cookies não essenciais) são pedidos em campos separados, podem ser recusados sem impedir o uso da Plataforma e não fazem parte do aceite destes Termos. A data, a hora e a versão aceita ficam registradas.
 
-1.3. Estes Termos seguem a legislação brasileira, em especial o Código de Defesa do Consumidor (Lei nº 8.078/1990 — CDC), a Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012), o Marco Civil da Internet (Lei nº 12.965/2014), o Decreto nº 7.962/2013 e a LGPD (Lei nº 13.709/2018). **Nenhuma cláusula destes Termos limita ou exclui direitos que a lei garante ao consumidor.**
+1.3. Estes Termos seguem a legislação brasileira, em especial o Código de Defesa do Consumidor (Lei nº 8.078/1990, CDC), a Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012), o Marco Civil da Internet (Lei nº 12.965/2014), o Decreto nº 7.962/2013 e a LGPD (Lei nº 13.709/2018). **Nenhuma cláusula destes Termos limita ou exclui direitos que a lei garante ao consumidor.**
 
 ## 2\. O que a LUUKSE oferece
 
@@ -93,9 +93,9 @@
 
 6.3. **A LUUKSE não armazena os dados completos do cartão.** O cartão é tokenizado pelo Asaas; a LUUKSE guarda apenas um código (token) e os últimos dígitos para identificação.
 
-6.4. **Tarifas do Asaas — o que o motorista paga e o que não paga.**
+6.4. **Tarifas do Asaas: o que o motorista paga e o que não paga.**
 
-**Tabela 6.4 — Tarifas do Asaas e responsável pelo pagamento**
+**Tabela 6.4: Tarifas do Asaas e responsável pelo pagamento**
 
 | Tarifa do Asaas | Quando ocorre | Quem paga |
 | :---- | :---- | :---- |
@@ -119,7 +119,7 @@ As tarifas do Asaas utilizadas nos exemplos destes Termos são ilustrativas; a t
 4. **Tarifa do Asaas** sobre a cobrança, conforme a tabela do Asaas.  
 5. **Remuneração do motorista:** a remuneração do motorista segue a política de repasse vigente da LUUKSE, que pode ser alterada. Os descontos do plano e dos cupons concedidos pela LUUKSE não reduzem a remuneração do motorista.
 
-**Tabela 6.5 — Exemplo de viagem de R\$ 100,00 (preço cheio), com valores pagos pelo cliente**
+**Tabela 6.5: Exemplo de viagem de R\$ 100,00 (preço cheio), com valores pagos pelo cliente**
 
 | Modalidade | Cliente paga |
 | :---- | :---- |
@@ -249,7 +249,7 @@ A tarifa do Asaas é cobrada sobre a cobrança: no Pix, a tarifa ilustrativa dos
 * **Cartão de crédito à vista:** liberação em 32 (trinta e dois) dias contados do pagamento;  
 * **Cartão de crédito parcelado:** liberação conforme o calendário do Asaas, em regra com cada parcela liberada mês a mês.
 
-O saldo do motorista ou da frota na subconta somente fica disponível para saque quando o Asaas libera o valor correspondente. Os prazos e as tarifas do Asaas podem ser alterados pelo Asaas a qualquer tempo, e a LUUKSE não controla essas condições. Recomenda-se que o motorista e a empresa de frota consultem sempre os termos e condições vigentes do próprio Asaas, publicados em [https\://www\.asaas.com/precos-e-taxas](https://www.google.com/url?q=https://www.asaas.com/precos-e-taxas&sa=D&source=editors&ust=1793331560016389&usg=AOvVaw22vKVUXwMxbrZmtpBMQRmy). O saque, as tarifas de saque e as demais regras da subconta do motorista e da empresa de frota no Asaas seguem os termos e condições do Asaas, que podem ser alterados pelo Asaas a qualquer tempo. A LUUKSE não se responsabiliza por alterações promovidas pelo Asaas após o repasse dos valores à subconta.
+O saldo do motorista ou da frota na subconta somente fica disponível para saque quando o Asaas libera o valor correspondente. Os prazos e as tarifas do Asaas podem ser alterados pelo Asaas a qualquer tempo, e a LUUKSE não controla essas condições. Recomenda-se que o motorista e a empresa de frota consultem sempre os termos e condições vigentes do próprio Asaas, publicados em [https\://www\.asaas.com/precos-e-taxas](https://www.asaas.com/precos-e-taxas). O saque, as tarifas de saque e as demais regras da subconta do motorista e da empresa de frota no Asaas seguem os termos e condições do Asaas, que podem ser alterados pelo Asaas a qualquer tempo. A LUUKSE não se responsabiliza por alterações promovidas pelo Asaas após o repasse dos valores à subconta.
 
 7A.11.1. **Antecipação (opcional).** Quando disponibilizada pelo Asaas, o motorista ou a empresa de frota poderá optar por antecipar os recebíveis de cartão de crédito, arcando com o custo cobrado pelo Asaas (atualmente a partir de 1,15% ao mês, conforme a tabela do Asaas), que será descontado da sua própria parte. A adesão é opcional, e a LUUKSE não arca com esse custo. Antes da aceitação, o aplicativo exibe o custo da antecipação em reais. *Exemplo ilustrativo:* em uma viagem de R\$ 30,00 paga com cartão de crédito, o custo seria de cerca de R\$ 0,35; o valor efetivo depende da tabela vigente do Asaas e do prazo antecipado. A antecipação aplica-se somente aos pagamentos com cartão de crédito; os prazos do Pix (imediato) e do cartão de débito (3 dias) não se alteram.
 
@@ -451,7 +451,7 @@ Ocorrências operacionais registradas sobre uma viagem, como pane, acidente ou p
 
 8.6. **Decisões automatizadas.** A Plataforma distingue três situações: (a) **decisão automatizada**, tomada exclusivamente por sistema; (b) **apoio automatizado**, em que o sistema aplica uma medida provisória ou gera um alerta, mas a decisão final é de uma pessoa; e (c) **decisão humana**, tomada por pessoa da equipe LUUKSE.
 
-**Tabela 8.6 — Tratamento automatizado na Plataforma**
+**Tabela 8.6: Tratamento automatizado na Plataforma**
 
 | Situação | Tipo | Critério geral | Efeito |
 | :---- | :---- | :---- | :---- |
@@ -496,11 +496,11 @@ Nenhum bloqueio definitivo de conta, desligamento de motorista, recusa definitiv
 
 ## 14\. Contato
 
-LUUKSE INOVA SIMPLES (I.S.) — CNPJ 69.693.114/0001-60 Rua Rio Grande do Norte, 1436, sala 813, Savassi, Belo Horizonte/MG, CEP 30130-138 Telefone: (31) 3181-4630 — E-mail: **contato@luukseapp.com** — Site: **luukseapp.com** Encarregado(a) pelo tratamento de dados pessoais: contato pelo e-mail **privacidade@luukseapp.com**
+LUUKSE INOVA SIMPLES (I.S.), CNPJ 69.693.114/0001-60 Rua Rio Grande do Norte, 1436, sala 813, Savassi, Belo Horizonte/MG, CEP 30130-138 Telefone: (31) 3181-4630 · E-mail: **contato@luukseapp.com** · Site: **luukseapp.com** Encarregado(a) pelo tratamento de dados pessoais: contato pelo e-mail **privacidade@luukseapp.com**
 
 ---
 
-## ANEXO — Políticas Complementares
+## ANEXO: Políticas Complementares
 
 **Regra geral:** taxas, valores, prazos e tolerâncias deste Anexo aparecem no aplicativo **antes da confirmação** e valem conforme exibidos naquele momento. Nenhuma taxa não informada antes é cobrada. Mudanças valem apenas para viagens futuras.
 
