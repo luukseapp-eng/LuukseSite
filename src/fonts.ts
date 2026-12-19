@@ -1,0 +1,16 @@
+// Fontes hospedadas no próprio site (sem Google Fonts): nenhum dado do visitante vai para terceiros só para carregar a letra.
+// Só os alfabetos latino e latino estendido (português), nos pesos usados pelo site.
+import '@fontsource/inter/latin-400.css'
+import '@fontsource/inter/latin-500.css'
+import '@fontsource/inter/latin-600.css'
+import '@fontsource/inter/latin-700.css'
+import '@fontsource/inter/latin-ext-400.css'
+import '@fontsource/inter/latin-ext-500.css'
+import '@fontsource/inter/latin-ext-600.css'
+import '@fontsource/inter/latin-ext-700.css'
+import '@fontsource/playfair-display/latin-500.css'
+import '@fontsource/playfair-display/latin-600.css'
+import '@fontsource/playfair-display/latin-700.css'
+import '@fontsource/playfair-display/latin-ext-500.css'
+import '@fontsource/playfair-display/latin-ext-600.css'
+import '@fontsource/playfair-display/latin-ext-700.css'
