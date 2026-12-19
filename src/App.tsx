@@ -13,6 +13,7 @@ import SejaParceiro from './pages/SejaParceiro'
 import Excelencia from './pages/Excelencia'
 import Frotas from './pages/Frotas'
 import ExcluirConta from './pages/ExcluirConta'
+import CookieBanner from './components/CookieBanner'
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation()
@@ -47,6 +48,7 @@ function AppRoutes() {
         <Route path="/excluir-conta" element={<ExcluirConta />} />
       </Routes>
       <Footer />
+      <CookieBanner />
     </>
   )
 }
