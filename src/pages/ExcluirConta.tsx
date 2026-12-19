@@ -1,6 +1,7 @@
 {/* Texto APROVADO pela Angel em 10/12/2026.
     Fontes verificadas: Política de Privacidade, Seções 9.3 e 10.2; LuukseAPI
     src/identity/accountDeletion.js; LuukseApp DeleteAccountScreen. */}
+import { Link } from 'react-router-dom'
 import PageShell from './PageShell'
 
 const PRIVACY_EMAIL = 'privacidade@luukseapp.com'
@@ -71,7 +72,7 @@ export default function ExcluirConta() {
       <h2>Seus direitos</h2>
       <p>
         A exclusão é um dos direitos previstos no art. 18 da LGPD. Saiba mais sobre os
-        seus direitos na <a href="/privacidade">Política de Privacidade (Seção 10)</a> ou
+        seus direitos na <Link to="/privacidade">Política de Privacidade (Seção 10)</Link> ou
         fale com o Encarregado pelo e-mail {PRIVACY_EMAIL}.
       </p>
       <p>Última atualização: dezembro de 2026.</p>

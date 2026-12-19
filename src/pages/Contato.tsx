@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import PageShell from './PageShell'
 import styles from './FormPages.module.css'
 import LeadFeedback from '../components/LeadFeedback'
@@ -45,6 +46,9 @@ export default function Contato() {
             Mensagem
             <textarea name="mensagem" rows={5} required />
           </label>
+          <p className={styles.privacyNote}>
+            Seus dados são tratados conforme a <Link to="/privacidade">Política de Privacidade</Link>.
+          </p>
           <button type="submit" className="btn btn-primary" disabled={status === 'sending'}>
             Enviar mensagem
           </button>

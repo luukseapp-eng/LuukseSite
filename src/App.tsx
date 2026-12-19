@@ -13,6 +13,7 @@ import SejaParceiro from './pages/SejaParceiro'
 import Excelencia from './pages/Excelencia'
 import Frotas from './pages/Frotas'
 import ExcluirConta from './pages/ExcluirConta'
+import NaoEncontrada from './pages/NaoEncontrada'
 import CookieBanner from './components/CookieBanner'
 
 function ScrollToTop() {
@@ -46,6 +47,7 @@ function AppRoutes() {
         <Route path="/excelencia" element={<Excelencia />} />
         <Route path="/frotas" element={<Frotas />} />
         <Route path="/excluir-conta" element={<ExcluirConta />} />
+        <Route path="*" element={<NaoEncontrada />} />
       </Routes>
       <Footer />
       <CookieBanner />
