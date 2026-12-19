@@ -129,3 +129,13 @@
     grid-column: 1 / -1;
   }
 }
+
+/* Aviso de privacidade ao lado do botão de enviar (auditoria de 19/12/2026). */
+.privacyNote {
+  font-size: 0.85rem;
+  color: var(--warm-dim);
+}
+.privacyNote a {
+  color: var(--champagne-soft);
+  text-decoration: underline;
+}

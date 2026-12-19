@@ -18,6 +18,7 @@ const KIND_LABEL: Record<LeadKind, string> = {
  * Nenhum segredo fica no código: o endpoint é público e só recebe dados.
  */
 const ENDPOINT = (import.meta.env.VITE_LEADS_ENDPOINT as string | undefined)?.trim() || ''
+export const LEAD_TIMEOUT_MS = 15000
 
 function collect(form: HTMLFormElement) {
   const data: Record<string, string> = {}
@@ -33,13 +34,21 @@ export async function submitLead(kind: LeadKind, form: HTMLFormElement): Promise
   delete fields.website
 
   if (ENDPOINT) {
-    const res = await fetch(ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ kind, source: 'site', page: window.location.pathname, fields }),
-    })
-    if (!res.ok) throw new Error('Falha ao enviar')
-    return 'api'
+    // Sem resposta em 15 s, desiste e mostra o erro (auditoria de 19/12/2026): o botão não fica preso em "enviando".
+    const ctrl = new AbortController()
+    const timer = window.setTimeout(() => ctrl.abort(), LEAD_TIMEOUT_MS)
+    try {
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ kind, source: 'site', page: window.location.pathname, fields }),
+        signal: ctrl.signal,
+      })
+      if (!res.ok) throw new Error('Falha ao enviar')
+      return 'api'
+    } finally {
+      window.clearTimeout(timer)
+    }
   }
 
   const body = Object.entries(fields)

@@ -52,6 +52,9 @@ export default function SejaMotorista() {
               Experiência relevante
               <textarea name="experiencia" rows={4} placeholder="Conte brevemente sua trajetória" />
             </label>
+            <p className={styles.privacyNote}>
+              Seus dados são tratados conforme a <Link to="/privacidade">Política de Privacidade</Link>.
+            </p>
             <button type="submit" className="btn btn-primary" disabled={status === 'sending'}>
               Enviar interesse
             </button>
