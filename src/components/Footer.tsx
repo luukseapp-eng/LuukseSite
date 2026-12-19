@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import styles from './Footer.module.css'
 import { CONTACT, SOCIAL } from '../config/social'
 import AsaasSeal from './AsaasSeal'
+import { openCookiePreferences } from '../lib/consent'
 import type { ReactNode } from 'react'
 
 const icon = (d: ReactNode) => (
@@ -95,6 +96,7 @@ export default function Footer() {
           <Link to="/termos">Termos</Link>
           <Link to="/privacidade">Privacidade</Link>
           <Link to="/cookies">Cookies</Link>
+          <button type="button" className={styles.linkButton} onClick={openCookiePreferences}>Preferências de cookies</button>
           <Link to="/excluir-conta">Excluir conta</Link>
         </div>
       </div>

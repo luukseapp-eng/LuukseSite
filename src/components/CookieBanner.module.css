@@ -1,0 +1,22 @@
+.banner {
+  position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 1000;
+  width: min(760px, calc(100% - 2rem)); background: var(--black-elevated); color: var(--warm-white);
+  border: 1px solid var(--champagne-dim); border-radius: 16px; padding: 1.1rem 1.25rem; box-shadow: 0 16px 48px rgba(0,0,0,0.55);
+}
+.title { font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 0.35rem; }
+.text { font-size: 0.9rem; color: var(--warm-muted); }
+.text a { color: var(--champagne-soft); text-decoration: underline; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.9rem; }
+/* Aceitar e recusar com o mesmo destaque (Política de Privacidade, 8.2). */
+.primary, .secondary { flex: 1 1 140px; min-height: 44px; border-radius: 10px; font: inherit; font-weight: 600; cursor: pointer; padding: 0.55rem 1rem; }
+.primary { background: var(--champagne); color: var(--black); border: 1px solid var(--champagne); }
+.secondary { background: transparent; color: var(--warm-white); border: 1px solid var(--warm-dim); }
+.primary:focus-visible, .secondary:focus-visible, .toggle input:focus-visible { outline: 2px solid var(--champagne-soft); outline-offset: 2px; }
+.overlay { position: fixed; inset: 0; z-index: 1001; background: rgba(0,0,0,0.65); display: grid; place-items: center; padding: 1rem; }
+.dialog { width: min(560px, 100%); max-height: calc(100vh - 2rem); overflow: auto; background: var(--black-elevated); border: 1px solid var(--champagne-dim); border-radius: 16px; padding: 1.4rem; }
+.category { border-top: 1px solid var(--graphite-line); padding: 0.9rem 0; display: flex; gap: 1rem; align-items: flex-start; justify-content: space-between; }
+.category h3 { font-size: 0.98rem; margin-bottom: 0.2rem; }
+.category p { font-size: 0.85rem; color: var(--warm-muted); }
+.toggle { display: flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; color: var(--warm-muted); white-space: nowrap; }
+.toggle input { width: 20px; height: 20px; accent-color: var(--champagne); }
+.always { font-size: 0.8rem; color: var(--champagne-soft); white-space: nowrap; }

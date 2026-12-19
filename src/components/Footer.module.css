@@ -135,3 +135,10 @@
   opacity: 0.4;
   cursor: not-allowed;
 }
+
+/* "Preferências de cookies": botão com cara de link (reabre a janela do aviso de cookies). */
+.linkButton {
+  background: none; border: 0; padding: 0; font: inherit; font-size: 0.9rem; color: var(--warm-muted); text-align: left; cursor: pointer;
+  transition: color 0.25s var(--ease);
+}
+.linkButton:hover, .linkButton:focus-visible { color: var(--champagne-soft); }
