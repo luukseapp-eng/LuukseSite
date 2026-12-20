@@ -4,7 +4,7 @@
 
 Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 
-**Versão 7.8 — Data: 28/11/2026 — Vigência: a partir da publicação na Plataforma**
+**Versão 7.8 · Data: 28/11/2026 · Vigência: a partir da publicação na Plataforma**
 
 **Histórico de versões**
 
@@ -68,7 +68,7 @@ Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 - **Base legal da certidão exigida:** cumprimento de obrigação legal (art. 7º, II, da LGPD) **somente** quanto à coleta e à conferência da autenticidade, da validade e da correspondência da certidão exigida pelo **art. 11-B, IV, da Lei nº 12.587/2012** e pela regulamentação do município. Essa base não autoriza, por si só, classificação de risco, cruzamento de bases nem reprovação além desse requisito. As verificações adicionais da LUUKSE têm base própria, conforme o item seguinte.
 - **Base legal das verificações adicionais (mandados, Polícia Federal, análise individual e checagem mensal):** são verificações de segurança que a LUUKSE pede no cadastro, a pedido do próprio motorista (procedimento preliminar ao contrato, art. 7º, V, da LGPD) e, quanto à segurança dos passageiros, o **legítimo interesse** (art. 7º, IX), **somente para dados que não são sensíveis**; nunca para a biometria (Seção 3.2). O legítimo interesse tem fundamento próprio em cada consulta, pois a lei exige a certidão, mas não disciplina a análise do seu conteúdo nem a frequência de reverificação. O uso dessa base depende de **teste de balanceamento (LIA)** documentado, que avalia a necessidade e a proporcionalidade do tratamento: o motorista transporta passageiros sozinhos, inclusive à noite; um fato novo após o cadastro só seria conhecido tarde demais sem a reverificação; a checagem usa as mesmas certidões, guarda apenas metadados e não é mostrada a clientes. O motorista é informado dessa checagem no cadastro e pode se opor a ela, conforme o procedimento de oposição descrito abaixo. O resultado de uma consulta nunca é tratado como prova de culpa.
 - **Forma:** as certidões enviadas pelo motorista são conferidas por uma pessoa da equipe LUUKSE. Além disso, a **consulta de antecedentes na Polícia Federal** é feita pelo fornecedor de verificação de identidade (Didit, Seção 3.6), como operador da LUUKSE, e a **consulta de mandados de prisão** é feita no Banco Nacional de Mandados de Prisão (BNMP) do Conselho Nacional de Justiça (CNJ), nos termos abaixo.
-- **Consulta de mandados de prisão (CNJ — BNMP):** consultamos o BNMP, **somente na parte aberta ao público**, que mostra mandados de prisão pendentes e vigentes, com o nome, a data de nascimento e, quando o canal permitir e for necessário, o CPF e o nome da mãe do motorista. A consulta é feita por **pessoa da equipe LUUKSE**; só usamos consulta automatizada se as regras do CNJ permitirem, e nunca contornamos mecanismos de segurança do site. O resultado (“nada consta”, “consta” ou “inconclusivo”) e o comprovante em PDF ficam com acesso restrito e registrado. **“Nada consta” não significa que não existam antecedentes**, e **“consta” ou “inconclusivo” (por exemplo, homônimo) não reprova ninguém sozinho**: a pessoa da equipe confirma a identidade e a situação do registro, e o caso segue as três situações abaixo. Dados restritos ou sigilosos não são acessados.
+- **Consulta de mandados de prisão (CNJ/BNMP):** consultamos o BNMP, **somente na parte aberta ao público**, que mostra mandados de prisão pendentes e vigentes, com o nome, a data de nascimento e, quando o canal permitir e for necessário, o CPF e o nome da mãe do motorista. A consulta é feita por **pessoa da equipe LUUKSE**; só usamos consulta automatizada se as regras do CNJ permitirem, e nunca contornamos mecanismos de segurança do site. O resultado (“nada consta”, “consta” ou “inconclusivo”) e o comprovante em PDF ficam com acesso restrito e registrado. **“Nada consta” não significa que não existam antecedentes**, e **“consta” ou “inconclusivo” (por exemplo, homônimo) não reprova ninguém sozinho**: a pessoa da equipe confirma a identidade e a situação do registro, e o caso segue as três situações abaixo. Dados restritos ou sigilosos não são acessados.
 - **Consulta na Polícia Federal pelo Didit:** o Didit pede à Polícia Federal a certidão de antecedentes criminais do motorista, com o CPF, o nome e a data de nascimento já validados no cadastro, e com a ciência do motorista no aplicativo. O resultado pode ser “nada consta”, “consta” ou “inconclusivo” (por exemplo, homônimo ou certidão que a Polícia Federal não emite online). **“Consta” ou “inconclusivo” não é registro criminal confirmado** e vai para análise de uma pessoa. A base legal é a mesma das verificações adicionais, acima.
 - **As três situações:** (a) **documento ausente, ilegível, vencido ou inválido:** o requisito documental não está cumprido, e o cadastro não é aprovado, ou o recebimento de viagens fica suspenso, até a regularização, sem qualquer juízo sobre a conduta do motorista; (b) **registro não vinculado ao motorista ou sem conteúdo desfavorável:** os casos de homônimo, erro cadastral ou certidão incorreta, bem como os registros em que tenha havido absolvição, reconhecimento de inocência, de inexistência do fato ou de negativa de autoria, são desconsiderados; e (c) **registro confirmado e relevante:** é submetido à avaliação individual, segundo os critérios abaixo. A existência de processo, distribuição ou apontamento não será tratada como condenação. Quando o documento ou a regulamentação aplicável exigir certidão negativa, a LUUKSE verificará separadamente o atendimento desse requisito formal. A avaliação interna de segurança considerará apenas fatos confirmados e relevantes, sem presumir culpa pela mera existência de investigação ou processo.
 - **Critérios da avaliação individual:** a análise é feita **caso a caso**, com base em fontes oficiais ou verificáveis, e considera: (i) a distinção entre **condenação definitiva** e processo, investigação ou apontamento ainda sem decisão definitiva; (ii) o **tipo do fato**, considerado somente quando houver **conexão objetiva** com os riscos do transporte individual de passageiros, como crimes praticados com violência ou grave ameaça à pessoa, crimes contra a dignidade sexual, crimes relacionados à condução de veículos e fraudes ou crimes patrimoniais cujas circunstâncias revelem risco concreto aos passageiros; (iii) a **data do fato** e o tempo decorrido, a **reabilitação** e a **extinção da punibilidade**; (iv) a confirmação do **vínculo de identidade** entre o registro e o motorista; (v) a eventual **reincidência**; e (vi) a possibilidade de **medidas menos restritivas** que a reprovação. **Não são utilizados** critérios baseados em renda, bairro ou local de residência, raça, cor, etnia, religião, nacionalidade, origem, gênero, orientação sexual ou qualquer outra característica discriminatória. **Não haverá reprovação automática** em razão do tipo penal, da existência de investigação, de distribuição ou de processo sem trânsito em julgado, da antiguidade do fato ou do cumprimento da pena; esses elementos são apenas ponderados na avaliação individual. **Nenhuma reprovação definitiva é tomada exclusivamente com base em decisão automatizada**: a decisão final é sempre de uma pessoa da equipe. **Justificativa:** A verificação se justifica pela segurança das viagens: o transporte individual de passageiros, inclusive no período noturno e em situações de vulnerabilidade, exige medidas proporcionais de prevenção contra violência, fraude, roubo, sequestro e riscos da condução.
@@ -119,23 +119,23 @@ Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 
 4.2. **Tabela de finalidades e bases legais.** Cada finalidade de tratamento tem a base legal indicada abaixo.
 
-**Tabela 4.2 — Finalidades e bases legais**
+**Tabela 4.2: Finalidades e bases legais**
 
 | Finalidade | Base legal (LGPD) |
 |----|----|
 | Criar e gerenciar contas; prestar o serviço; conectar clientes e motoristas | Execução de contrato (art. 7º, V) |
 | Usar a geolocalização (precisa ou aproximada, somente durante o uso do aplicativo) para conectar, acompanhar e concluir a viagem | Execução de contrato (art. 7º, V) |
-| Compartilhar a viagem em tempo real e acionar SOS | Legítimo interesse — segurança dos usuários (art. 7º, IX) |
+| Compartilhar a viagem em tempo real e acionar SOS | Legítimo interesse: segurança dos usuários (art. 7º, IX) |
 | Processar pagamentos, split, repasses, conciliação e contestações | Execução de contrato (art. 7º, V) |
-| Emitir documentos fiscais e manter escrituração contábil | Obrigação legal (art. 7º, II) — legislação tributária e Código Civil, arts. 1.179 e 1.194 |
-| Verificar documentos de motoristas (CNH com EAR, CRLV) | Obrigação legal (art. 7º, II) — art. 11-B da Lei 12.587/2012 |
-| Coletar e verificar formalmente a certidão de antecedentes exigida no cadastro (requisito documental) | Obrigação legal (art. 7º, II) — art. 11-B, IV, da Lei 12.587/2012 |
+| Emitir documentos fiscais e manter escrituração contábil | Obrigação legal (art. 7º, II): legislação tributária e Código Civil, arts. 1.179 e 1.194 |
+| Verificar documentos de motoristas (CNH com EAR, CRLV) | Obrigação legal (art. 7º, II): art. 11-B da Lei 12.587/2012 |
+| Coletar e verificar formalmente a certidão de antecedentes exigida no cadastro (requisito documental) | Obrigação legal (art. 7º, II): art. 11-B, IV, da Lei 12.587/2012 |
 | Avaliar individualmente registros confirmados e relevantes (análise interna de segurança) | Procedimento preliminar ao contrato, a pedido do motorista (art. 7º, V) e legítimo interesse (art. 7º, IX), só para dado não sensível, com teste de balanceamento (Seção 3.3) |
 | Reverificar antecedentes todo mês e por evento relevante | legítimo interesse (art. 7º, IX), só para dado não sensível, com teste de balanceamento (Seção 3.3); sem reprovação automática e com oposição possível (Seção 3.3) |
-| Consultar mandados de prisão (CNJ — BNMP, parte pública) no cadastro | Procedimento preliminar ao contrato (art. 7º, V) e legítimo interesse (art. 7º, IX), só para dado não sensível, com teste de balanceamento (Seção 3.3) |
+| Consultar mandados de prisão (CNJ/BNMP, parte pública) no cadastro | Procedimento preliminar ao contrato (art. 7º, V) e legítimo interesse (art. 7º, IX), só para dado não sensível, com teste de balanceamento (Seção 3.3) |
 | Consultar a certidão de antecedentes na Polícia Federal pelo Didit no cadastro | Procedimento preliminar ao contrato (art. 7º, V) e legítimo interesse (art. 7º, IX), só para dado não sensível, com teste de balanceamento (Seção 3.3) |
-| Guardar a data, a hora e as versões do texto e do aplicativo do aceite das declarações do motorista | Exercício regular de direitos (art. 7º, VI) — prova do aceite |
-| Guardar o IP e o tipo de aparelho do aceite das declarações do motorista | Legítimo interesse (art. 7º, IX) — prevenção a fraude e segurança, com teste de balanceamento; e exercício regular de direitos (art. 7º, VI), se houver disputa |
+| Guardar a data, a hora e as versões do texto e do aplicativo do aceite das declarações do motorista | Exercício regular de direitos (art. 7º, VI): prova do aceite |
+| Guardar o IP e o tipo de aparelho do aceite das declarações do motorista | Legítimo interesse (art. 7º, IX): prevenção a fraude e segurança, com teste de balanceamento; e exercício regular de direitos (art. 7º, VI), se houver disputa |
 | Verificar o cadastro do motorista (a aprovação pode ser automática quando tudo for favorável) | Procedimentos preliminares ao contrato, a pedido do motorista (art. 7º, V). A análise humana de qualquer pendência e o direito à revisão (art. 20) são garantias, e não base legal |
 | Confirmar a identidade do motorista por biometria (sensível) | Art. 11, II, “g”, da LGPD (sem legítimo interesse nem consentimento como base) |
 | Verificar o documento e os dados cadastrais do motorista no cadastro (Didit, Seção 3.6) | Procedimentos preliminares ao contrato, a pedido do motorista (art. 7º, V) |
@@ -146,7 +146,7 @@ Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 | Usar imagem, voz ou depoimento do motorista em divulgação | Consentimento específico e facultativo (art. 7º, I), revogável |
 | Atendimento, inclusive pela Luxia | Execução de contrato (art. 7º, V) |
 | Prevenir fraudes em pagamentos e contas | Legítimo interesse (art. 7º, IX), com teste de balanceamento documentado |
-| Guardar registros de acesso | Obrigação legal — Marco Civil, art. 15 (art. 7º, II) |
+| Guardar registros de acesso | Obrigação legal: Marco Civil, art. 15 (art. 7º, II) |
 | Melhorar a Plataforma com dados agregados ou anonimizados | Legítimo interesse (art. 7º, IX) |
 | Marketing | Consentimento (art. 7º, I), revogável a qualquer momento |
 | Cookies não essenciais | Consentimento (art. 7º, I) |
@@ -180,7 +180,7 @@ A LUUKSE não vende dados pessoais.
 
 6.1. Alguns prestadores podem tratar dados fora do Brasil. Os servidores desses prestadores **podem estar localizados no Brasil ou no exterior (por exemplo, nos Estados Unidos)**. Quando houver transferência internacional, a LUUKSE somente a realiza nas hipóteses do art. 33 da LGPD e segundo a Resolução CD/ANPD nº 19/2024, com as salvaguardas indicadas abaixo. O mecanismo adotado é a **incorporação integral e sem alterações das cláusulas-padrão contratuais** aprovadas pela Resolução CD/ANPD nº 19/2024 ao contrato com cada fornecedor, antes do início da transferência. Antes de cada nova transferência, a LUUKSE indica nesta tabela o fornecedor, o país ou a região de tratamento e os dados enviados.
 
-**Tabela 6.1 — Prestadores e transferência internacional**
+**Tabela 6.1: Prestadores e transferência internacional**
 
 | Destino | Dados | Localização | Salvaguarda, se houver transferência |
 |----|----|----|----|
@@ -229,7 +229,7 @@ A LUUKSE não vende dados pessoais.
 
 9.3. **Tabela de retenção.**
 
-**Tabela 9.3 — Prazos de retenção**
+**Tabela 9.3: Prazos de retenção**
 
 | Categoria | Prazo | Justificativa | Ao fim do prazo |
 |----|----|----|----|
@@ -245,7 +245,7 @@ A LUUKSE não vende dados pessoais.
 | Documentos de motoristas vencidos ou substituídos | Regra adotada: a imagem do documento é eliminada quando não for mais necessária; fica guardada só a evidência mínima (tipo de documento, últimos dígitos do número, validade, data e resultado da verificação) por 5 anos | Minimização (art. 6º, III, da LGPD) e prova da verificação feita (art. 7º, VI) | Eliminação |
 | Metadados da verificação de antecedentes (tipo de certidão, órgão emissor, datas, código de autenticação ou hash e resultado resumido, como “conferido”, “inconclusivo” ou “registro confirmado”, sem linguagem de culpa) | Enquanto o cadastro estiver ativo e, depois, até 5 anos contados do seu encerramento; a certidão não é guardada e é eliminada logo após a análise; acesso restrito | Prova de que a verificação foi feita (art. 7º, VI, da LGPD) e minimização (art. 6º, III) | Eliminação |
 | Certidões enviadas pelo motorista (arquivo) | Eliminadas depois da conferência por uma pessoa da equipe e, em todo caso, **em até 30 dias** contados do recebimento do arquivo completo, inclusive cópias temporárias; ficam só os metadados da linha acima. Se houver contestação, suspeita de fraude ou processo, fica só o tempo necessário, com acesso restrito | Minimização (art. 6º, III, da LGPD): o arquivo só é necessário para a conferência | Eliminação |
-| Consulta de mandados de prisão (CNJ — BNMP): resultado e comprovante em PDF | Resultado: junto dos metadados da verificação (linha acima). PDF: eliminado **em até 30 dias** da decisão, se o resultado for favorável; se houver comunicação de resultado desfavorável, em até 30 dias da decisão final, depois da contestação e da revisão (cláusula 7A.4.4 dos Termos de Uso) | Prova de que a verificação foi feita (art. 7º, VI, da LGPD) e minimização (art. 6º, III) | Eliminação |
+| Consulta de mandados de prisão (CNJ/BNMP): resultado e comprovante em PDF | Resultado: junto dos metadados da verificação (linha acima). PDF: eliminado **em até 30 dias** da decisão, se o resultado for favorável; se houver comunicação de resultado desfavorável, em até 30 dias da decisão final, depois da contestação e da revisão (cláusula 7A.4.4 dos Termos de Uso) | Prova de que a verificação foi feita (art. 7º, VI, da LGPD) e minimização (art. 6º, III) | Eliminação |
 | Verificação no Didit (imagens do documento, selfie, prova de vida, vetor facial e resultado detalhado) | Eliminados no Didit **em até 30 dias** contados da decisão final do cadastro (se houver resultado desfavorável, da decisão final depois da contestação e da revisão), ou antes, quando já não forem necessários; a LUUKSE pede ao Didit a confirmação da eliminação. Localmente ficam só o resultado mínimo, nos prazos da linha de metadados acima | Necessário só para a decisão e para a revisão (art. 6º, III, da LGPD) | Eliminação |
 | Declarações do motorista (veracidade e confidencialidade): data, hora, versões do texto e do aplicativo e identificador do aceite | Enquanto o cadastro estiver ativo e, depois, até 5 anos contados do seu encerramento | Prova do aceite e defesa em reclamações (art. 7º, VI, da LGPD) | Eliminação |
 | Declarações do motorista: IP e tipo de aparelho do aceite | **24 meses** contados do aceite (ou do último aceite); em caso de incidente, fraude ou processo, até o fim da apuração | Prevenção a fraude e segurança (art. 7º, IX, da LGPD) e prova do aceite em caso de disputa (art. 7º, VI) | Eliminação (fica só o registro do aceite da linha acima) |
@@ -306,7 +306,7 @@ Os pedidos são gratuitos.
 
 ## 15. Contato
 
-LUUKSE INOVA SIMPLES (I.S.) — CNPJ 69.693.114/0001-60  
+LUUKSE INOVA SIMPLES (I.S.), CNPJ 69.693.114/0001-60  
 Rua Rio Grande do Norte, 1436, sala 813, Savassi, Belo Horizonte/MG, CEP 30130-138  
 Telefone: (31) 3181-4630  
 Encarregado(a) pelo tratamento de dados pessoais: contato pelo e-mail **privacidade@luukseapp.com**  

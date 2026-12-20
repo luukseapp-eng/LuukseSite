@@ -6,7 +6,7 @@ import PageShell from './PageShell'
 
 const PRIVACY_EMAIL = 'privacidade@luukseapp.com'
 
-const mailSubject = 'Privacidade — Exclusão de conta'
+const mailSubject = 'Privacidade: exclusão de conta'
 const mailBody = [
   'Olá,',
   '',
@@ -45,7 +45,7 @@ export default function ExcluirConta() {
       <p>
         Se não conseguir entrar no aplicativo, peça a exclusão por e-mail ao Encarregado
         de dados da LUUKSE. Escreva para <strong>{PRIVACY_EMAIL}</strong> com o assunto
-        “Privacidade — Exclusão de conta”, informando nome completo e o e-mail ou telefone
+        “Privacidade: exclusão de conta”, informando nome completo e o e-mail ou telefone
         cadastrado na conta, para confirmarmos que você é o titular. Respondemos em até
         15 dias. O pedido é gratuito.
       </p>
