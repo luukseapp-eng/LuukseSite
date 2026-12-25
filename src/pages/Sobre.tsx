@@ -16,7 +16,7 @@ export default function Sobre() {
       <p>
         Nosso propósito é oferecer mobilidade privada com excelência consistente: veículos
         selecionados, motoristas formados pela Academia LUUKSE e uma experiência personalizada,
-        do aroma à conversa, do silêncio à pontualidade.
+        do guarda-chuva à conversa, do silêncio à pontualidade.
       </p>
       <h2>O que nos move</h2>
       <ul>
