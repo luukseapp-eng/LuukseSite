@@ -12,7 +12,7 @@ const pillars = [
   },
   {
     title: 'Atendimento',
-    text: 'Detalhes que antecipam necessidades: água, aroma, silêncio ou conversa, conforme você preferir.',
+    text: 'Detalhes que antecipam necessidades: água, guarda-chuva, silêncio ou conversa, conforme você preferir.',
   },
   {
     title: 'Veículo',
@@ -51,7 +51,7 @@ export default function Experiencia() {
 
         <div className={`${styles.extras} reveal`}>
           <p>
-            Água · aroma · preferências de rota · silêncio ou conversa · personalização contínua
+            Água · guarda-chuva · preferências de rota · silêncio ou conversa · personalização contínua
           </p>
         </div>
       </div>

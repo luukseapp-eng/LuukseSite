@@ -4,7 +4,7 @@ import styles from './PorQue.module.css'
 const reasons = [
   { title: 'Seu tempo em primeiro lugar', text: 'Pontualidade tratada como compromisso, do encontro ao desembarque.' },
   { title: 'Privacidade no trajeto', text: 'Discrição orienta postura, conversa e presença. O que acontece no trajeto permanece no trajeto.' },
-  { title: 'Personalização contínua', text: 'Água, aroma, rota, silêncio ou conversa: o cuidado com suas preferências continua a cada viagem.' },
+  { title: 'Personalização contínua', text: 'Água, guarda-chuva, rota, silêncio ou conversa: o cuidado com suas preferências continua a cada viagem.' },
   { title: 'Padrão que se mantém', text: 'Motoristas formados e avaliados pela Academia LUUKSE e reconhecidos pelo Programa Excelência.' },
 ]
 

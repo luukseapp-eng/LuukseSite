@@ -24,7 +24,7 @@ const panels = [
     id: 'experiencia',
     title: 'EXPERIÊNCIA LUUKSE',
     subtitle: 'O protocolo completo',
-    text: 'Do acolhimento ao desembarque: água, aroma, silêncio ou conversa, rota e presença. Tudo sob o padrão da marca.',
+    text: 'Do acolhimento ao desembarque: água, guarda-chuva, silêncio ou conversa, rota e presença. Tudo sob o padrão da marca.',
   },
 ]
 
