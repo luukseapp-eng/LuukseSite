@@ -4,7 +4,7 @@
 
 Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 
-**Versão 7.8 · Data: 28/11/2026 · Vigência: a partir da publicação na Plataforma**
+**Versão 7.9 · Data: 24/12/2026 · Vigência: a partir da publicação na Plataforma**
 
 **Histórico de versões**
 
@@ -16,6 +16,7 @@ Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 | 7.6 | 30/10/2026 | Revisão jurídica: bases legais vinculadas a cada finalidade e ao tipo de dado, sem legítimo interesse para dados sensíveis e com biometria no art. 11 da LGPD (Seção 4); prazos de guarda por categoria, sem prazo geral de cinco anos (Seção 9); Programa Excelência com ciclos contados da data de início das operações reais (Termos, cláusula 7B.4); exceção de segurança no sigilo do cliente (Seção 11.3). |
 | 7.7 | 30/10/2026 | Verificação de identidade e antecedentes do motorista no cadastro: certidões enviadas pelo motorista, consulta de mandados de prisão no CNJ (BNMP) e consulta na Polícia Federal, biometria facial como dado sensível (art. 11 da LGPD), Didit como operador (empresa dos EUA, com processamento na Irlanda) e transferência internacional pelas cláusulas-padrão da ANPD (art. 33), guarda do aceite das declarações (IP e aparelho por 24 meses), aprovação automatizada quando tudo estiver favorável, análise humana de qualquer pendência, bloqueio ou suspensão e pedido de revisão do motorista (art. 20); texto simplificado e prazos de guarda fixados (Seções 3.1, 3.2, 3.3, 3.6, 4.2, 5.5, 6.1, 7.7 e 9.3). |
 | 7.8 | 28/11/2026 | Pagamentos e dados de cartão processados pelo Asaas, instituição de pagamento; a LUUKSE não guarda o número completo do cartão, o CVV nem a trilha, apenas um token, a bandeira, a validade e os últimos dígitos; os dados do cartão do gestor ficam ligados ao plano só para a cobrança das viagens dos membros e só enquanto ele for gestor (Seções 3.1 e 5.3). |
+| 7.9 | 24/12/2026 | Checagem de início de turno (Seção 3.4): aviso de que a checagem com IA é regra do serviço, com base na execução do contrato e na segurança e prevenção à fraude; análise por IA da OpenAI, nos Estados Unidos; revisão pela equipe LUUKSE e por uma pessoa quando preciso, com pedido de revisão pelo recurso no app; prazos de guarda das fotos. |
 
 ## 1. Apresentação
 
@@ -83,15 +84,15 @@ Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 
 - **Como funciona:** antes de ficar disponível para corridas, o motorista faz, pela câmera do app, uma selfie de corpo inteiro com uma pose sorteada e 4 fotos do carro. Não é possível usar fotos da galeria, e a foto é apagada do celular depois de enviada.
 - **Finalidade:** confirmar que quem dirige é o motorista cadastrado e prevenir fraudes, garantindo a segurança de clientes e motoristas. Também conferimos o padrão de vestimenta, a limpeza do carro e a pose.
-- **Base legal:** a selfie usada para conferir a identidade é dado biométrico, ou seja, dado pessoal sensível. Nós a tratamos para prevenção à fraude e segurança do titular na identificação e autenticação (LGPD, art. 11, II, “g”). A conferência de vestimenta e de limpeza do carro faz parte da execução do contrato com o motorista (art. 7º, V).
-- **Fornecedores:** as fotos são analisadas por inteligência artificial da OpenAI, configurada para não guardar as solicitações. Ela não usa os dados para treinar modelos e pode mantê-los por até 30 dias apenas para monitorar abusos. A comparação de rosto e a prova de vida são feitas pela própria LUUKSE ou por fornecedores de verificação de identidade, quando contratados, pelo prazo previsto em contrato. Esses fornecedores podem tratar os dados fora do Brasil, com as garantias exigidas pela LGPD (art. 33).
-- **Decisões e revisão:** se a IA ficar em dúvida mais de uma vez, a checagem vai para análise da equipe LUUKSE. Se o rosto não conferir, o motorista fica bloqueado até essa análise humana, é avisado do motivo e pode pedir a revisão pelo Suporte (art. 20).
+- **Base legal:** a selfie usada para conferir a identidade é dado biométrico, ou seja, dado pessoal sensível. Nós a tratamos para prevenção à fraude e segurança do titular na identificação e autenticação (LGPD, art. 11, II, “g”). A conferência de vestimenta e de limpeza do carro faz parte da execução do contrato com o motorista (art. 7º, V). A checagem com IA é regra do serviço, necessária para executar o contrato com o motorista e para a segurança e a prevenção à fraude, e não depende de consentimento.
+- **Fornecedores:** as fotos da checagem são analisadas por uma IA da OpenAI, nos Estados Unidos, que não usa as fotos para treinar. Esse envio é uma transferência internacional de dados, feita com as garantias exigidas pela LGPD (art. 33) e indicadas na Seção 6. A OpenAI é configurada para não guardar as solicitações e pode mantê-las por até 30 dias apenas para monitorar abusos. A comparação de rosto e a prova de vida são feitas pela própria LUUKSE ou por fornecedores de verificação de identidade, quando contratados, pelo prazo previsto em contrato. Esses fornecedores podem tratar os dados fora do Brasil, com as garantias exigidas pela LGPD (art. 33).
+- **Decisões e revisão:** em caso de dúvida, a equipe LUUKSE revisa e, se precisar, uma pessoa decide. Se o rosto não conferir, o motorista fica bloqueado até essa análise, é avisado do motivo e pode pedir a revisão da decisão automatizada pelo recurso no app (art. 20).
 - **Por quanto tempo guardamos:**
   - **Foto reprovada:** não é guardada; é conferida e descartada na hora.
-  - **Fotos da checagem aprovada mais recente:** até a próxima checagem aprovada.
+  - **Fotos da checagem mais recente:** guardamos só as fotos da checagem mais recente, que são apagadas quando o motorista faz a próxima.
   - **Checagem iniciada e não concluída:** apagada após 1 dia.
-  - **Casos analisados pela LUUKSE:** guardados enquanto a análise ou o bloqueio estiver em aberto, e apagados 180 dias após a decisão.
-  - **Motorista desligado ou que encerrou a conta:** fotos apagadas em 30 dias.
+  - **Reprovação ou recurso:** se houver reprovação ou recurso, as fotos ficam por 180 dias e depois são apagadas.
+  - **Motorista que sair da LUUKSE (desligado ou que encerrou a conta):** as fotos são apagadas em 30 dias.
   - **Registro de cada checagem (data, hora, resultado e motivo, sem fotos):** 12 meses. O da checagem aprovada mais recente fica enquanto a conta existir.
 
 3.5. **Programa Excelência (motoristas).** Se você é motorista, tratamos dados das suas viagens e do seu desempenho para apurar o Programa Excelência (ranking, selos, títulos e premiações), conforme os Termos de Uso (cláusula 7B).
@@ -312,4 +313,4 @@ Telefone: (31) 3181-4630
 Encarregado(a) pelo tratamento de dados pessoais: contato pelo e-mail **privacidade@luukseapp.com**  
 Site: **luukseapp.com**
 
-Última atualização: 28 de novembro de 2026 (versão 7.8).
+Última atualização: 24 de dezembro de 2026 (versão 7.9).
