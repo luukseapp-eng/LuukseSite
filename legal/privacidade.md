@@ -4,7 +4,7 @@
 
 Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 
-**Versão 7.9 · Data: 24/12/2026 · Vigência: a partir da publicação na Plataforma**
+**Versão 7.10 · Data: 29/12/2026 · Vigência: a partir da publicação na Plataforma**
 
 **Histórico de versões**
 
@@ -17,6 +17,7 @@ Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 | 7.7 | 30/10/2026 | Verificação de identidade e antecedentes do motorista no cadastro: certidões enviadas pelo motorista, consulta de mandados de prisão no CNJ (BNMP) e consulta na Polícia Federal, biometria facial como dado sensível (art. 11 da LGPD), Didit como operador (empresa dos EUA, com processamento na Irlanda) e transferência internacional pelas cláusulas-padrão da ANPD (art. 33), guarda do aceite das declarações (IP e aparelho por 24 meses), aprovação automatizada quando tudo estiver favorável, análise humana de qualquer pendência, bloqueio ou suspensão e pedido de revisão do motorista (art. 20); texto simplificado e prazos de guarda fixados (Seções 3.1, 3.2, 3.3, 3.6, 4.2, 5.5, 6.1, 7.7 e 9.3). |
 | 7.8 | 28/11/2026 | Pagamentos e dados de cartão processados pelo Asaas, instituição de pagamento; a LUUKSE não guarda o número completo do cartão, o CVV nem a trilha, apenas um token, a bandeira, a validade e os últimos dígitos; os dados do cartão do gestor ficam ligados ao plano só para a cobrança das viagens dos membros e só enquanto ele for gestor (Seções 3.1 e 5.3). |
 | 7.9 | 24/12/2026 | Checagem de início de turno (Seção 3.4): aviso de que a checagem com IA é regra do serviço, com base na execução do contrato e na segurança e prevenção à fraude; análise por IA da OpenAI, nos Estados Unidos; revisão pela equipe LUUKSE e por uma pessoa quando preciso, com pedido de revisão pelo recurso no app; prazos de guarda das fotos. |
+| 7.10 | 29/12/2026 | Sexo, opcional, no cadastro e no perfil de clientes e motoristas (Seção 3.1): usado para o tratamento (Sra./Sr.) e para totais internos. |
 
 ## 1. Apresentação
 
@@ -36,7 +37,7 @@ Como a LUUKSE trata dados pessoais com respeito, segurança e transparência.
 
 3.1. **Dados gerais**, conforme a funcionalidade usada:
 
-- **Cadastro:** nome, e-mail, telefone, CPF, foto de perfil, dados de autenticação.
+- **Cadastro:** nome, e-mail, telefone, CPF, foto de perfil, dados de autenticação, sexo, opcional, usado para o tratamento (Sra./Sr.) e para totais internos.
 - **Motoristas e parceiros:** documentos pessoais, CNH, CRLV e dados do veículo, dados bancários e chave Pix (informados ao Asaas), certidões enviadas pelo motorista, resultado da verificação de antecedentes e da consulta de mandados de prisão, nome da mãe, nome do pai (se informado) e estados onde residiu (para as consultas de antecedentes), biometria facial, imagens do documento e selfie com prova de vida (verificação de identidade), e registro do aceite das declarações (data, hora, IP, tipo de aparelho e versão do texto). Para empresas parceiras de frota: dados da empresa, do representante e da equipe que usa o portal.
 - **Programa Excelência (motoristas):** indicadores de desempenho nas viagens (como avaliações, pontualidade, cancelamentos e ocorrências), posição no ranking, selos e títulos, registros de advertências e de sua análise, e dados de apuração e pagamento de premiações (Seção 3.5).
 - **Viagens:** origem, destino, trajeto, horários, categoria, avaliações, histórico.
@@ -313,4 +314,4 @@ Telefone: (31) 3181-4630
 Encarregado(a) pelo tratamento de dados pessoais: contato pelo e-mail **privacidade@luukseapp.com**  
 Site: **luukseapp.com**
 
-Última atualização: 24 de dezembro de 2026 (versão 7.9).
+Última atualização: 29 de dezembro de 2026 (versão 7.10).
